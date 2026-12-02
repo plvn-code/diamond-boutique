@@ -1,0 +1,1290 @@
+{
+ "products": [
+  {
+   "slug": "kurtka-zymova-puhova",
+   "cat": "outer",
+   "fabric": "puffer",
+   "name": {
+    "ru": "Зимова куртка об'ємна"
+   },
+   "price": 4250,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Новинка зимової колекції: об'ємна стьобана куртка, у якій точно не замерзнеш. Три кольори — чорний, шоколад і червоний."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорна"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgCBFGroYrX_f6",
+      "DgCBFGroYrX_f5",
+      "DgCBFGroYrX_f7",
+      "DgCBFGroYrX_f2"
+     ]
+    },
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#4a3127",
+     "photos": [
+      "DgCBFGroYrX_f4",
+      "DgCBFGroYrX_f3"
+     ]
+    },
+    {
+     "id": "red",
+     "name": {
+      "ru": "Червона"
+     },
+     "hex": "#8e1b22",
+     "photos": [
+      "DgCBFGroYrX_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DgCBFGroYrX_f6",
+    "DgCBFGroYrX_f5",
+    "DgCBFGroYrX_f7",
+    "DgCBFGroYrX_f2",
+    "DgCBFGroYrX_f4",
+    "DgCBFGroYrX_f3",
+    "DgCBFGroYrX_f9"
+   ],
+   "source": "DgCBFGroYrX",
+   "date": "2026-11-22",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-zymova-z-poyasom",
+   "cat": "outer",
+   "fabric": "puffer",
+   "name": {
+    "ru": "Зимова куртка з поясом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Подовжена зимова куртка з капюшоном і поясом на талії — тримає силует навіть в об'ємному пуховику."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорна"
+     },
+     "hex": "#151515",
+     "photos": [
+      "DfEXTfeIH_u_f2",
+      "DfEXTfeIH_u_f1",
+      "DfEXTfeIH_u_0"
+     ]
+    }
+   ],
+   "photos": [
+    "DfEXTfeIH_u_f2",
+    "DfEXTfeIH_u_f1",
+    "DfEXTfeIH_u_0"
+   ],
+   "source": "DfEXTfeIH_u",
+   "date": "2026-10-29",
+   "isNew": true
+  },
+  {
+   "slug": "kurtka-utepleno-glyanets",
+   "cat": "outer",
+   "fabric": "puffer",
+   "name": {
+    "ru": "Утеплена куртка, глянець"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Утеплена осінньо-зимова куртка з глянцевим блиском і об'ємним капюшоном."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "mocha",
+     "name": {
+      "ru": "Мокко"
+     },
+     "hex": "#6b4a35",
+     "photos": [
+      "DfEXTfeIH_u_f3",
+      "DfEXTfeIH_u_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DfEXTfeIH_u_f3",
+    "DfEXTfeIH_u_f4"
+   ],
+   "source": "DfEXTfeIH_u",
+   "date": "2026-10-29",
+   "isNew": false
+  },
+  {
+   "slug": "kurtka-zymova-bordo",
+   "cat": "outer",
+   "fabric": "puffer",
+   "name": {
+    "ru": "Зимова куртка, бордо"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "lead": {
+    "ru": "Тепла зимова куртка в найулюбленішому кольорі сезону — глибокому бордо."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "wine",
+     "name": {
+      "ru": "Бордо"
+     },
+     "hex": "#5e1a24",
+     "photos": [
+      "DfEXTfeIH_u_f5",
+      "DfEXTfeIH_u_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DfEXTfeIH_u_f5",
+    "DfEXTfeIH_u_f6"
+   ],
+   "source": "DfEXTfeIH_u",
+   "date": "2026-10-29",
+   "isNew": false
+  },
+  {
+   "slug": "puhovyk-ukorochenyi",
+   "cat": "outer",
+   "fabric": "puffer",
+   "name": {
+    "ru": "Пуховик укорочений"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Короткий об'ємний пуховик з високим коміром — яскравий рожевий або чистий білий."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#e9a7c9",
+     "photos": [
+      "DgDTxT8Il0C_f1",
+      "DgDTxT8Il0C_f0",
+      "DgDTxT8Il0C_f5"
+     ]
+    },
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f1f1f1",
+     "photos": [
+      "DgDTxT8Il0C_f3",
+      "DgDTxT8Il0C_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "DgDTxT8Il0C_f1",
+    "DgDTxT8Il0C_f0",
+    "DgDTxT8Il0C_f5",
+    "DgDTxT8Il0C_f3",
+    "DgDTxT8Il0C_f2"
+   ],
+   "source": "DgDTxT8Il0C",
+   "date": "2026-11-22",
+   "isNew": true
+  },
+  {
+   "slug": "zhylet-uteplenyi",
+   "cat": "outer",
+   "fabric": "puffer",
+   "name": {
+    "ru": "Жилет утеплений з поясом"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Теплий стьобаний жилет з поясом: поверх худі, світшота чи костюма. Кілька кольорів у наявності."
+   },
+   "details": [
+    {
+     "ru": "Пояс у комплекті"
+    }
+   ],
+   "colors": [
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#3f2a22",
+     "photos": [
+      "DgDTxT8Il0C_f8",
+      "DgDTxT8Il0C_0",
+      "DfbhDKpIYI3_f2",
+      "DgDTxT8Il0C_f7"
+     ]
+    },
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сірий"
+     },
+     "hex": "#9a9a9e",
+     "photos": [
+      "DfbhDKpIYI3_f6",
+      "DfbhDKpIYI3_f5"
+     ]
+    },
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорний"
+     },
+     "hex": "#141414",
+     "photos": [
+      "DgDTxT8Il0C_f6",
+      "DfbhDKpIYI3_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DgDTxT8Il0C_f8",
+    "DgDTxT8Il0C_0",
+    "DfbhDKpIYI3_f2",
+    "DgDTxT8Il0C_f7",
+    "DfbhDKpIYI3_f6",
+    "DfbhDKpIYI3_f5",
+    "DgDTxT8Il0C_f6",
+    "DfbhDKpIYI3_f8"
+   ],
+   "source": "DfbhDKpIYI3",
+   "date": "2026-11-07",
+   "isNew": true
+  },
+  {
+   "slug": "kostyum-uteplenyi",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Утеплений костюм — хіт продажів"
+   },
+   "price": 3500,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "lead": {
+    "ru": "Наш хіт продажів: утеплений костюм — худі та штани палаццо або джогери. Багато кольорів, усі покажемо в Direct."
+   },
+   "details": [
+    {
+     "ru": "Штани палаццо або джогери"
+    }
+   ],
+   "colors": [
+    {
+     "id": "mustard",
+     "name": {
+      "ru": "Гірчичний"
+     },
+     "hex": "#b8862f",
+     "photos": [
+      "DfPA8_bIMyY_f2",
+      "DfPA8_bIMyY_f3",
+      "DfPA8_bIMyY_0"
+     ]
+    },
+    {
+     "id": "taupe",
+     "name": {
+      "ru": "Тауп"
+     },
+     "hex": "#9c8f86",
+     "photos": [
+      "DfPA8_bIMyY_f4",
+      "DfPA8_bIMyY_f5"
+     ]
+    },
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#bcd3ea",
+     "photos": [
+      "DfPA8_bIMyY_f6",
+      "DfPA8_bIMyY_f7"
+     ]
+    },
+    {
+     "id": "cream",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#efe9dc",
+     "photos": [
+      "DfPA8_bIMyY_f9",
+      "DfPA8_bIMyY_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfPA8_bIMyY_f2",
+    "DfPA8_bIMyY_f3",
+    "DfPA8_bIMyY_0",
+    "DfPA8_bIMyY_f4",
+    "DfPA8_bIMyY_f5",
+    "DfPA8_bIMyY_f6",
+    "DfPA8_bIMyY_f7",
+    "DfPA8_bIMyY_f9",
+    "DfPA8_bIMyY_f8"
+   ],
+   "source": "DfPA8_bIMyY",
+   "date": "2026-11-02",
+   "isNew": true
+  },
+  {
+   "slug": "kostyum-flisovyi",
+   "cat": "suits",
+   "fabric": "fleece",
+   "name": {
+    "ru": "Теплий флісовий костюм"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "М'який флісовий костюм на блискавці у різних кольорах — є моделі зі штанами палаццо."
+   },
+   "details": [
+    {
+     "ru": "Є моделі зі штанами палаццо"
+    }
+   ],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#3b2722",
+     "photos": [
+      "De4EY3dIsqU_f3",
+      "De4EY3dIsqU_f4",
+      "De4EY3dIsqU_f2",
+      "De4EY3dIsqU_f9"
+     ]
+    },
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сірий"
+     },
+     "hex": "#8d8d91",
+     "photos": [
+      "De4EY3dIsqU_f6",
+      "De4EY3dIsqU_f7"
+     ]
+    }
+   ],
+   "photos": [
+    "De4EY3dIsqU_f3",
+    "De4EY3dIsqU_f4",
+    "De4EY3dIsqU_f2",
+    "De4EY3dIsqU_f9",
+    "De4EY3dIsqU_f6",
+    "De4EY3dIsqU_f7"
+   ],
+   "source": "De4EY3dIsqU",
+   "date": "2026-10-24",
+   "isNew": false
+  },
+  {
+   "slug": "kostyum-vyazanyi-spidnytsya",
+   "cat": "suits",
+   "fabric": "knit",
+   "name": {
+    "ru": "В'язаний костюм зі спідницею"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "One Size"
+   ],
+   "lead": {
+    "ru": "В'язаний костюм: светр і плісована спідниця міні. One Size — сідає від S до XL. Три кольори, серед них молочний і чорний."
+   },
+   "details": [
+    {
+     "ru": "One Size: від S до XL"
+    },
+    {
+     "ru": "Кольори: молочний, чорний та інші"
+    }
+   ],
+   "colors": [
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочний"
+     },
+     "hex": "#eee8dc",
+     "photos": [
+      "DemFhYOoJsN_f3",
+      "DemFhYOoJsN_f2",
+      "DemFhYOoJsN_f4",
+      "DemFhYOoJsN_f6"
+     ]
+    }
+   ],
+   "photos": [
+    "DemFhYOoJsN_f3",
+    "DemFhYOoJsN_f2",
+    "DemFhYOoJsN_f4",
+    "DemFhYOoJsN_f6"
+   ],
+   "source": "DemFhYOoJsN",
+   "date": "2026-10-17",
+   "isNew": false
+  },
+  {
+   "slug": "kostyum-rozhevyi",
+   "cat": "suits",
+   "fabric": "knit",
+   "name": {
+    "ru": "Рожевий костюм"
+   },
+   "price": 1600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Яскравий рожевий костюм: укорочена кофта на блискавці та широкі штани."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#e58ab5",
+     "photos": [
+      "DeRYwykImAV_f3",
+      "DeRYwykImAV_f4"
+     ]
+    }
+   ],
+   "photos": [
+    "DeRYwykImAV_f3",
+    "DeRYwykImAV_f4"
+   ],
+   "source": "DeRYwykImAV",
+   "date": "2026-10-09",
+   "isNew": false
+  },
+  {
+   "slug": "korset-dzhynsovyi",
+   "cat": "suits",
+   "fabric": "denim",
+   "name": {
+    "ru": "Образ: джинсовий корсет і білі брюки"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Джинсовий корсет поверх білої сорочки з об'ємними рукавами і широкі білі брюки — образ, у якому ви будете в центрі уваги."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Блакитний денім"
+     },
+     "hex": "#8fb0cf",
+     "photos": [
+      "DeRYwykImAV_f8",
+      "DeRYwykImAV_f0",
+      "Dd8IiGuIDR6_f0",
+      "DeRYwykImAV_f9"
+     ]
+    }
+   ],
+   "photos": [
+    "DeRYwykImAV_f8",
+    "DeRYwykImAV_f0",
+    "Dd8IiGuIDR6_f0",
+    "DeRYwykImAV_f9"
+   ],
+   "source": "DeRYwykImAV",
+   "date": "2026-10-09",
+   "isNew": false
+  },
+  {
+   "slug": "sorochka-v-klitynku",
+   "cat": "tops",
+   "fabric": "cotton",
+   "name": {
+    "ru": "Сорочка оверсайз у клітинку"
+   },
+   "price": 1740,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Найбільший вибір сорочок у клітинку: щільні, оверсайз, на кожен день і на прохолодну осінь."
+   },
+   "details": [
+    {
+     "ru": "Для замовлення — напишіть у Direct"
+    }
+   ],
+   "colors": [
+    {
+     "id": "wine",
+     "name": {
+      "ru": "Бордова клітинка"
+     },
+     "hex": "#6d2430",
+     "photos": [
+      "DfzlIynodC9_f1",
+      "DfzlIynodC9_f2",
+      "DfzlIynodC9_f3"
+     ]
+    },
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Коричнева клітинка"
+     },
+     "hex": "#6a5a4e",
+     "photos": [
+      "DfzlIynodC9_f4"
+     ]
+    },
+    {
+     "id": "cream",
+     "name": {
+      "ru": "Світла клітинка"
+     },
+     "hex": "#e8e2d6",
+     "photos": [
+      "DfzlIynodC9_f5"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожева клітинка"
+     },
+     "hex": "#de87a8",
+     "photos": [
+      "DfzlIynodC9_f6",
+      "DfzlIynodC9_f7",
+      "DfzlIynodC9_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfzlIynodC9_f1",
+    "DfzlIynodC9_f2",
+    "DfzlIynodC9_f3",
+    "DfzlIynodC9_f4",
+    "DfzlIynodC9_f5",
+    "DfzlIynodC9_f6",
+    "DfzlIynodC9_f7",
+    "DfzlIynodC9_f8"
+   ],
+   "source": "DfzlIynodC9",
+   "date": "2026-11-16",
+   "isNew": true
+  },
+  {
+   "slug": "kardygan-old-money",
+   "cat": "tops",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кардиган Old Money"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Вишуканий лаконічний кардиган з контрастними ґудзиками у стилі quiet luxury. Три кольори: білий, рожевий і чорний."
+   },
+   "details": [
+    {
+     "ru": "Кольори: білий, рожевий, чорний"
+    }
+   ],
+   "colors": [
+    {
+     "id": "white",
+     "name": {
+      "ru": "Білий"
+     },
+     "hex": "#f3f1ec",
+     "photos": [
+      "Ddi13y9o-CJ_f2",
+      "Ddv77VAofDy_f4",
+      "Ddv77VAofDy_f5",
+      "Ddi13y9o-CJ_f1"
+     ]
+    },
+    {
+     "id": "pink",
+     "name": {
+      "ru": "Рожевий"
+     },
+     "hex": "#efb3c8",
+     "photos": [
+      "Ddi13y9o-CJ_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddi13y9o-CJ_f2",
+    "Ddv77VAofDy_f4",
+    "Ddv77VAofDy_f5",
+    "Ddi13y9o-CJ_f1",
+    "Ddi13y9o-CJ_f3"
+   ],
+   "source": "Ddi13y9o-CJ",
+   "date": "2026-09-21",
+   "isNew": false
+  },
+  {
+   "slug": "kardygan-v-yazanyi",
+   "cat": "tops",
+   "fabric": "knit",
+   "name": {
+    "ru": "В'язаний кардиган"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Класичний в'язаний кардиган — легко доповнить образ на кожен день."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "camel",
+     "name": {
+      "ru": "Карамель"
+     },
+     "hex": "#b98a56",
+     "photos": [
+      "Ddi13y9o-CJ_f4"
+     ]
+    },
+    {
+     "id": "grey",
+     "name": {
+      "ru": "Сірий"
+     },
+     "hex": "#8f9094",
+     "photos": [
+      "Ddi13y9o-CJ_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddi13y9o-CJ_f4",
+    "Ddi13y9o-CJ_f5"
+   ],
+   "source": "Ddi13y9o-CJ",
+   "date": "2026-09-21",
+   "isNew": false
+  },
+  {
+   "slug": "kardygan-u-smuzhku",
+   "cat": "tops",
+   "fabric": "knit",
+   "name": {
+    "ru": "Кардиган у смужку"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "В'язаний кардиган у смужку в карамельному та блакитному кольорі."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "caramel",
+     "name": {
+      "ru": "Карамельний"
+     },
+     "hex": "#b07a45",
+     "photos": [
+      "Ddi13y9o-CJ_f9",
+      "Ddi13y9o-CJ_f7"
+     ]
+    },
+    {
+     "id": "sky",
+     "name": {
+      "ru": "Блакитний"
+     },
+     "hex": "#a9c6e4",
+     "photos": [
+      "Ddi13y9o-CJ_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddi13y9o-CJ_f9",
+    "Ddi13y9o-CJ_f7",
+    "Ddi13y9o-CJ_f8"
+   ],
+   "source": "Ddi13y9o-CJ",
+   "date": "2026-09-21",
+   "isNew": false
+  },
+  {
+   "slug": "suknya-trykotazhna-rubchyk",
+   "cat": "dresses",
+   "fabric": "knit",
+   "name": {
+    "ru": "Трикотажна сукня в рубчик"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Найстильніша осінньо-зимова сукня: облягаючий трикотаж у рубчик, довжина міді. Носіть зі шкіряною курткою або довгим кардиганом."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежева"
+     },
+     "hex": "#d7b994",
+     "photos": [
+      "DfmVbNqIsqP_f2",
+      "DfmVbNqIsqP_f1"
+     ]
+    },
+    {
+     "id": "milk",
+     "name": {
+      "ru": "Молочна"
+     },
+     "hex": "#efe8dd",
+     "photos": [
+      "DfmVbNqIsqP_f4",
+      "DfmVbNqIsqP_f5",
+      "DfmVbNqIsqP_f3"
+     ]
+    },
+    {
+     "id": "mocha",
+     "name": {
+      "ru": "Мокко"
+     },
+     "hex": "#8a6a55",
+     "photos": [
+      "DfmVbNqIsqP_f6",
+      "DfmVbNqIsqP_f7",
+      "DfmVbNqIsqP_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "DfmVbNqIsqP_f2",
+    "DfmVbNqIsqP_f1",
+    "DfmVbNqIsqP_f4",
+    "DfmVbNqIsqP_f5",
+    "DfmVbNqIsqP_f3",
+    "DfmVbNqIsqP_f6",
+    "DfmVbNqIsqP_f7",
+    "DfmVbNqIsqP_f8"
+   ],
+   "source": "DfmVbNqIsqP",
+   "date": "2026-11-11",
+   "isNew": true
+  },
+  {
+   "slug": "komplekt-zhyletka-suknya",
+   "cat": "dresses",
+   "fabric": "knit",
+   "name": {
+    "ru": "Комплект: жилетка і сукня-сорочка"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "lead": {
+    "ru": "В'язана жилетка з поясом поверх сукні-сорочки в клітинку: підкреслює талію і виглядає струнко."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "brown",
+     "name": {
+      "ru": "Шоколад і клітинка"
+     },
+     "hex": "#4a3328",
+     "photos": [
+      "DeeDsk2IB1u_f8",
+      "DeeDsk2IB1u_f7",
+      "DeeDsk2IB1u_f9",
+      "DeeDsk2IB1u_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "DeeDsk2IB1u_f8",
+    "DeeDsk2IB1u_f7",
+    "DeeDsk2IB1u_f9",
+    "DeeDsk2IB1u_f2"
+   ],
+   "source": "DeeDsk2IB1u",
+   "date": "2026-10-14",
+   "isNew": false
+  },
+  {
+   "slug": "suknya-shokoladna",
+   "cat": "dresses",
+   "fabric": "suiting",
+   "name": {
+    "ru": "Сукня шоколадна з пишною спідницею"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Коротка сукня глибокого шоколадного кольору з пишною спідницею і об'ємними рукавами."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "choco",
+     "name": {
+      "ru": "Шоколад"
+     },
+     "hex": "#3a261f",
+     "photos": [
+      "DgW98VkNMr3_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "DgW98VkNMr3_f5"
+   ],
+   "source": "DgW98VkNMr3",
+   "date": "2026-11-30",
+   "isNew": true
+  },
+  {
+   "slug": "dzhynsy-pryami-temni",
+   "cat": "jeans",
+   "fabric": "denim",
+   "name": {
+    "ru": "Джинси прямі, темний денім"
+   },
+   "price": 1600,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Прямі джинси класичного темного діму — модель за найнижчою ціною."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "indigo",
+     "name": {
+      "ru": "Темно-сині"
+     },
+     "hex": "#2f4566",
+     "photos": [
+      "Dd8IiGuIDR6_f1",
+      "Dd8IiGuIDR6_f2"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd8IiGuIDR6_f1",
+    "Dd8IiGuIDR6_f2"
+   ],
+   "source": "Dd8IiGuIDR6",
+   "date": "2026-10-01",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-z-pryntom",
+   "cat": "jeans",
+   "fabric": "denim",
+   "name": {
+    "ru": "Джинси з принтом"
+   },
+   "price": 1900,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [
+    "25",
+    "26",
+    "27"
+   ],
+   "lead": {
+    "ru": "Широкі джинси з принтом по всьому діму. Залишились останні розміри."
+   },
+   "details": [
+    {
+     "ru": "Залишились розміри 25, 26, 27"
+    }
+   ],
+   "colors": [
+    {
+     "id": "blue",
+     "name": {
+      "ru": "Блакитні"
+     },
+     "hex": "#7d9cc0",
+     "photos": [
+      "Dd8IiGuIDR6_f4",
+      "Dd8IiGuIDR6_f3",
+      "Dd8IiGuIDR6_f5",
+      "DgQQ4AwIWr0_f5"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd8IiGuIDR6_f4",
+    "Dd8IiGuIDR6_f3",
+    "Dd8IiGuIDR6_f5",
+    "DgQQ4AwIWr0_f5"
+   ],
+   "source": "Dd8IiGuIDR6",
+   "date": "2026-10-01",
+   "isNew": false
+  },
+  {
+   "slug": "dzhynsy-bezhevi",
+   "cat": "jeans",
+   "fabric": "denim",
+   "name": {
+    "ru": "Джинси бежеві широкі"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Бежеві широкі джинси з високою посадкою, у розмірах від 34. На цю модель знизили ціну — встигніть забрати свій розмір."
+   },
+   "details": [
+    {
+     "ru": "Розміри від 34"
+    },
+    {
+     "ru": "Знижена ціна"
+    }
+   ],
+   "colors": [
+    {
+     "id": "beige",
+     "name": {
+      "ru": "Бежеві"
+     },
+     "hex": "#d8ccbb",
+     "photos": [
+      "Dd8IiGuIDR6_f7",
+      "Dd8IiGuIDR6_f6",
+      "Dd8IiGuIDR6_f8"
+     ]
+    }
+   ],
+   "photos": [
+    "Dd8IiGuIDR6_f7",
+    "Dd8IiGuIDR6_f6",
+    "Dd8IiGuIDR6_f8"
+   ],
+   "source": "Dd8IiGuIDR6",
+   "date": "2026-10-01",
+   "isNew": false
+  },
+  {
+   "slug": "bryuky-chorni",
+   "cat": "jeans",
+   "fabric": "suiting",
+   "name": {
+    "ru": "Чорні брюки, що стрункішають"
+   },
+   "price": null,
+   "old": null,
+   "sale": false,
+   "parts": [],
+   "sizes": [],
+   "lead": {
+    "ru": "Найбажаніша модель брюк, яка приховує зайву вагу і дуже класно сідає. П'ять образів — з футболкою, сорочкою, кардиганом, сіткою чи светром."
+   },
+   "details": [],
+   "colors": [
+    {
+     "id": "black",
+     "name": {
+      "ru": "Чорні"
+     },
+     "hex": "#111111",
+     "photos": [
+      "Ddv77VAofDy_f1",
+      "Ddv77VAofDy_f8",
+      "Ddv77VAofDy_f6",
+      "Ddv77VAofDy_f3"
+     ]
+    }
+   ],
+   "photos": [
+    "Ddv77VAofDy_f1",
+    "Ddv77VAofDy_f8",
+    "Ddv77VAofDy_f6",
+    "Ddv77VAofDy_f3"
+   ],
+   "source": "Ddv77VAofDy",
+   "date": "2026-09-26",
+   "isNew": false
+  }
+ ],
+ "fabrics": {
+  "puffer": {
+   "ru": "Утеплена плащівка"
+  },
+  "fleece": {
+   "ru": "Фліс"
+  },
+  "knit": {
+   "ru": "Трикотаж"
+  },
+  "cotton": {
+   "ru": "Бавовна"
+  },
+  "denim": {
+   "ru": "Денім"
+  },
+  "suiting": {
+   "ru": "Костюмна тканина"
+  }
+ },
+ "cats": [
+  {
+   "id": "outer",
+   "name": {
+    "ru": "Куртки та жилети"
+   },
+   "lead": {
+    "ru": "Зимова колекція"
+   },
+   "cover": "DgDTxT8Il0C_f8"
+  },
+  {
+   "id": "suits",
+   "name": {
+    "ru": "Костюми"
+   },
+   "lead": {
+    "ru": "Утеплені, флісові, в'язані"
+   },
+   "cover": "DfPA8_bIMyY_f9"
+  },
+  {
+   "id": "tops",
+   "name": {
+    "ru": "Сорочки та кардигани"
+   },
+   "lead": {
+    "ru": "Клітинка і Old Money"
+   },
+   "cover": "DfzlIynodC9_f6"
+  },
+  {
+   "id": "dresses",
+   "name": {
+    "ru": "Сукні"
+   },
+   "lead": {
+    "ru": "Трикотаж на осінь"
+   },
+   "cover": "DfmVbNqIsqP_f6"
+  },
+  {
+   "id": "jeans",
+   "name": {
+    "ru": "Джинси та брюки"
+   },
+   "lead": {
+    "ru": "Від 25 розміру"
+   },
+   "cover": "Dd8IiGuIDR6_f4"
+  }
+ ],
+ "ed": {
+  "DgDTxT8Il0C_f1": [
+   720,
+   1280
+  ],
+  "DgCBFGroYrX_f6": [
+   720,
+   1280
+  ],
+  "DfEXTfeIH_u_f5": [
+   720,
+   1280
+  ],
+  "DfmVbNqIsqP_f6": [
+   720,
+   1280
+  ],
+  "DfmVbNqIsqP_f2": [
+   720,
+   1280
+  ],
+  "DfmVbNqIsqP_f4": [
+   720,
+   1280
+  ],
+  "DfmVbNqIsqP_f8": [
+   720,
+   1280
+  ],
+  "DfPA8_bIMyY_f9": [
+   720,
+   1280
+  ],
+  "DfPA8_bIMyY_f2": [
+   720,
+   1280
+  ],
+  "De4EY3dIsqU_f3": [
+   720,
+   1280
+  ],
+  "Ddi13y9o-CJ_f2": [
+   720,
+   1280
+  ],
+  "Ddi13y9o-CJ_f9": [
+   720,
+   1280
+  ],
+  "DgDTxT8Il0C_f8": [
+   720,
+   1280
+  ],
+  "DfbhDKpIYI3_f2": [
+   720,
+   1280
+  ],
+  "DetZ22Sg169_0": [
+   720,
+   1280
+  ],
+  "DeEtQq0Il9v_f8": [
+   720,
+   1280
+  ],
+  "DdWsSnbIWZ9_f5": [
+   720,
+   1280
+  ],
+  "DfzlIynodC9_f6": [
+   720,
+   1280
+  ]
+ }
+}

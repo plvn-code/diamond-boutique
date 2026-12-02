@@ -1,0 +1,4 @@
+/* Per-site design tokens / overrides (not synced from the template). */
+:root {
+  --brand: #111111;
+}

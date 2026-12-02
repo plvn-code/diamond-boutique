@@ -1,0 +1,147 @@
+"""DIAMOND BOUTIQUE catalogue — curated by hand from Instagram @diamond_boutique_official_ (reels 12 Sep – 30 Nov 2026).
+Ukrainian only (texts are plain strings). Photos = reel frames <code>_f0…f9 (scripts/frames.py) or covers <code>_0.
+Prices/sizes only where the reel or caption states them: winter jacket 4250 ₴ S–L (DgCBFGroYrX), insulated suits 3500 ₴
+XS–XL (DfPA8_bIMyY), plaid shirts 1740 ₴ (DfzlIynodC9, DfT6mUGoTdB), jeans 1600 / 1900 ₴ (Dd8IiGuIDR6), pink suit
+1600 ₴ (DeRYwykImAV), longsleeve 900 ₴ (DgQQ4AwIWr0). Everything else → price None («Ціну уточнюйте»).
+"""
+
+RATIO = 2 / 3
+
+CATS = [
+    ("outer", "Куртки та жилети", "Зимова колекція", "DgDTxT8Il0C_f8"),
+    ("suits", "Костюми", "Утеплені, флісові, в'язані", "DfPA8_bIMyY_f9"),
+    ("tops", "Сорочки та кардигани", "Клітинка і Old Money", "DfzlIynodC9_f6"),
+    ("dresses", "Сукні", "Трикотаж на осінь", "DfmVbNqIsqP_f6"),
+    ("jeans", "Джинси та брюки", "Від 25 розміру", "Dd8IiGuIDR6_f4"),
+]
+
+FABRICS = {
+    "puffer": "Утеплена плащівка",
+    "fleece": "Фліс",
+    "knit": "Трикотаж",
+    "cotton": "Бавовна",
+    "denim": "Денім",
+    "suiting": "Костюмна тканина",
+}
+
+FOCUS = {}
+
+XSXL = ["XS", "S", "M", "L", "XL"]
+SL = ["S", "M", "L"]
+
+PRODUCTS = [
+    # ── Куртки та жилети ──
+    dict(slug="kurtka-zymova-puhova", cat="outer", fabric="puffer", name="Зимова куртка об'ємна", price=4250, sizes=SL,
+         colors=[("black", "Чорна", "#141414", ["DgCBFGroYrX_f6", "DgCBFGroYrX_f5", "DgCBFGroYrX_f7", "DgCBFGroYrX_f2"]),
+                 ("brown", "Шоколад", "#4a3127", ["DgCBFGroYrX_f4", "DgCBFGroYrX_f3"]),
+                 ("red", "Червона", "#8e1b22", ["DgCBFGroYrX_f9"])],
+         lead="Новинка зимової колекції: об'ємна стьобана куртка, у якій точно не замерзнеш. Три кольори — чорний, шоколад і червоний.",
+         details=[], source="DgCBFGroYrX", date="2026-11-22", new=True),
+    dict(slug="kurtka-zymova-z-poyasom", cat="outer", fabric="puffer", name="Зимова куртка з поясом", price=None, sizes=SL,
+         colors=[("black", "Чорна", "#151515", ["DfEXTfeIH_u_f2", "DfEXTfeIH_u_f1", "DfEXTfeIH_u_0"])],
+         lead="Подовжена зимова куртка з капюшоном і поясом на талії — тримає силует навіть в об'ємному пуховику.",
+         details=[], source="DfEXTfeIH_u", date="2026-10-29", new=True),
+    dict(slug="kurtka-utepleno-glyanets", cat="outer", fabric="puffer", name="Утеплена куртка, глянець", price=None, sizes=SL,
+         colors=[("mocha", "Мокко", "#6b4a35", ["DfEXTfeIH_u_f3", "DfEXTfeIH_u_f4"])],
+         lead="Утеплена осінньо-зимова куртка з глянцевим блиском і об'ємним капюшоном.",
+         details=[], source="DfEXTfeIH_u", date="2026-10-29"),
+    dict(slug="kurtka-zymova-bordo", cat="outer", fabric="puffer", name="Зимова куртка, бордо", price=None, sizes=SL,
+         colors=[("wine", "Бордо", "#5e1a24", ["DfEXTfeIH_u_f5", "DfEXTfeIH_u_f6"])],
+         lead="Тепла зимова куртка в найулюбленішому кольорі сезону — глибокому бордо.",
+         details=[], source="DfEXTfeIH_u", date="2026-10-29"),
+    dict(slug="puhovyk-ukorochenyi", cat="outer", fabric="puffer", name="Пуховик укорочений", price=None, sizes=[],
+         colors=[("pink", "Рожевий", "#e9a7c9", ["DgDTxT8Il0C_f1", "DgDTxT8Il0C_f0", "DgDTxT8Il0C_f5"]),
+                 ("white", "Білий", "#f1f1f1", ["DgDTxT8Il0C_f3", "DgDTxT8Il0C_f2"])],
+         lead="Короткий об'ємний пуховик з високим коміром — яскравий рожевий або чистий білий.",
+         details=[], source="DgDTxT8Il0C", date="2026-11-22", new=True),
+    dict(slug="zhylet-uteplenyi", cat="outer", fabric="puffer", name="Жилет утеплений з поясом", price=None, sizes=[],
+         colors=[("brown", "Шоколад", "#3f2a22", ["DgDTxT8Il0C_f8", "DgDTxT8Il0C_0", "DfbhDKpIYI3_f2", "DgDTxT8Il0C_f7"]),
+                 ("grey", "Сірий", "#9a9a9e", ["DfbhDKpIYI3_f6", "DfbhDKpIYI3_f5"]),
+                 ("black", "Чорний", "#141414", ["DgDTxT8Il0C_f6", "DfbhDKpIYI3_f8"])],
+         lead="Теплий стьобаний жилет з поясом: поверх худі, світшота чи костюма. Кілька кольорів у наявності.",
+         details=["Пояс у комплекті"], source="DfbhDKpIYI3", date="2026-11-07", new=True),
+    dict(slug="kostyum-uteplenyi", cat="suits", fabric="fleece", name="Утеплений костюм — хіт продажів", price=3500, sizes=XSXL,
+         colors=[("mustard", "Гірчичний", "#b8862f", ["DfPA8_bIMyY_f2", "DfPA8_bIMyY_f3", "DfPA8_bIMyY_0"]),
+                 ("taupe", "Тауп", "#9c8f86", ["DfPA8_bIMyY_f4", "DfPA8_bIMyY_f5"]),
+                 ("sky", "Блакитний", "#bcd3ea", ["DfPA8_bIMyY_f6", "DfPA8_bIMyY_f7"]),
+                 ("cream", "Молочний", "#efe9dc", ["DfPA8_bIMyY_f9", "DfPA8_bIMyY_f8"])],
+         lead="Наш хіт продажів: утеплений костюм — худі та штани палаццо або джогери. Багато кольорів, усі покажемо в Direct.",
+         details=["Штани палаццо або джогери"], source="DfPA8_bIMyY", date="2026-11-02", new=True),
+    dict(slug="kostyum-flisovyi", cat="suits", fabric="fleece", name="Теплий флісовий костюм", price=None, sizes=[],
+         colors=[("choco", "Шоколад", "#3b2722", ["De4EY3dIsqU_f3", "De4EY3dIsqU_f4", "De4EY3dIsqU_f2", "De4EY3dIsqU_f9"]),
+                 ("grey", "Сірий", "#8d8d91", ["De4EY3dIsqU_f6", "De4EY3dIsqU_f7"])],
+         lead="М'який флісовий костюм на блискавці у різних кольорах — є моделі зі штанами палаццо.",
+         details=["Є моделі зі штанами палаццо"], source="De4EY3dIsqU", date="2026-10-24"),
+    dict(slug="kostyum-vyazanyi-spidnytsya", cat="suits", fabric="knit", name="В'язаний костюм зі спідницею", price=None, sizes=["One Size"],
+         colors=[("milk", "Молочний", "#eee8dc", ["DemFhYOoJsN_f3", "DemFhYOoJsN_f2", "DemFhYOoJsN_f4", "DemFhYOoJsN_f6"])],
+         lead="В'язаний костюм: светр і плісована спідниця міні. One Size — сідає від S до XL. Три кольори, серед них молочний і чорний.",
+         details=["One Size: від S до XL", "Кольори: молочний, чорний та інші"], source="DemFhYOoJsN", date="2026-10-17"),
+    dict(slug="kostyum-rozhevyi", cat="suits", fabric="knit", name="Рожевий костюм", price=1600, sizes=[],
+         colors=[("pink", "Рожевий", "#e58ab5", ["DeRYwykImAV_f3", "DeRYwykImAV_f4"])],
+         lead="Яскравий рожевий костюм: укорочена кофта на блискавці та широкі штани.",
+         details=[], source="DeRYwykImAV", date="2026-10-09"),
+    dict(slug="korset-dzhynsovyi", cat="suits", fabric="denim", name="Образ: джинсовий корсет і білі брюки", price=None, sizes=[],
+         colors=[("blue", "Блакитний денім", "#8fb0cf", ["DeRYwykImAV_f8", "DeRYwykImAV_f0", "Dd8IiGuIDR6_f0", "DeRYwykImAV_f9"])],
+         lead="Джинсовий корсет поверх білої сорочки з об'ємними рукавами і широкі білі брюки — образ, у якому ви будете в центрі уваги.",
+         details=[], source="DeRYwykImAV", date="2026-10-09"),
+    # ── Сорочки та кардигани ──
+    dict(slug="sorochka-v-klitynku", cat="tops", fabric="cotton", name="Сорочка оверсайз у клітинку", price=1740, sizes=[],
+         colors=[("wine", "Бордова клітинка", "#6d2430", ["DfzlIynodC9_f1", "DfzlIynodC9_f2", "DfzlIynodC9_f3"]),
+                 ("brown", "Коричнева клітинка", "#6a5a4e", ["DfzlIynodC9_f4"]),
+                 ("cream", "Світла клітинка", "#e8e2d6", ["DfzlIynodC9_f5"]),
+                 ("pink", "Рожева клітинка", "#de87a8", ["DfzlIynodC9_f6", "DfzlIynodC9_f7", "DfzlIynodC9_f8"])],
+         lead="Найбільший вибір сорочок у клітинку: щільні, оверсайз, на кожен день і на прохолодну осінь.",
+         details=["Для замовлення — напишіть у Direct"], source="DfzlIynodC9", date="2026-11-16", new=True),
+    dict(slug="kardygan-old-money", cat="tops", fabric="knit", name="Кардиган Old Money", price=None, sizes=[],
+         colors=[("white", "Білий", "#f3f1ec", ["Ddi13y9o-CJ_f2", "Ddv77VAofDy_f4", "Ddv77VAofDy_f5", "Ddi13y9o-CJ_f1"]),
+                 ("pink", "Рожевий", "#efb3c8", ["Ddi13y9o-CJ_f3"])],
+         lead="Вишуканий лаконічний кардиган з контрастними ґудзиками у стилі quiet luxury. Три кольори: білий, рожевий і чорний.",
+         details=["Кольори: білий, рожевий, чорний"], source="Ddi13y9o-CJ", date="2026-09-21"),
+    dict(slug="kardygan-v-yazanyi", cat="tops", fabric="knit", name="В'язаний кардиган", price=None, sizes=[],
+         colors=[("camel", "Карамель", "#b98a56", ["Ddi13y9o-CJ_f4"]), ("grey", "Сірий", "#8f9094", ["Ddi13y9o-CJ_f5"])],
+         lead="Класичний в'язаний кардиган — легко доповнить образ на кожен день.",
+         details=[], source="Ddi13y9o-CJ", date="2026-09-21"),
+    dict(slug="kardygan-u-smuzhku", cat="tops", fabric="knit", name="Кардиган у смужку", price=None, sizes=[],
+         colors=[("caramel", "Карамельний", "#b07a45", ["Ddi13y9o-CJ_f9", "Ddi13y9o-CJ_f7"]), ("sky", "Блакитний", "#a9c6e4", ["Ddi13y9o-CJ_f8"])],
+         lead="В'язаний кардиган у смужку в карамельному та блакитному кольорі.",
+         details=[], source="Ddi13y9o-CJ", date="2026-09-21"),
+    dict(slug="suknya-trykotazhna-rubchyk", cat="dresses", fabric="knit", name="Трикотажна сукня в рубчик", price=None, sizes=[],
+         colors=[("beige", "Бежева", "#d7b994", ["DfmVbNqIsqP_f2", "DfmVbNqIsqP_f1"]),
+                 ("milk", "Молочна", "#efe8dd", ["DfmVbNqIsqP_f4", "DfmVbNqIsqP_f5", "DfmVbNqIsqP_f3"]),
+                 ("mocha", "Мокко", "#8a6a55", ["DfmVbNqIsqP_f6", "DfmVbNqIsqP_f7", "DfmVbNqIsqP_f8"])],
+         lead="Найстильніша осінньо-зимова сукня: облягаючий трикотаж у рубчик, довжина міді. Носіть зі шкіряною курткою або довгим кардиганом.",
+         details=[], source="DfmVbNqIsqP", date="2026-11-11", new=True),
+    dict(slug="komplekt-zhyletka-suknya", cat="dresses", fabric="knit", name="Комплект: жилетка і сукня-сорочка", price=None, sizes=["S", "M"],
+         colors=[("brown", "Шоколад і клітинка", "#4a3328", ["DeeDsk2IB1u_f8", "DeeDsk2IB1u_f7", "DeeDsk2IB1u_f9", "DeeDsk2IB1u_f2"])],
+         lead="В'язана жилетка з поясом поверх сукні-сорочки в клітинку: підкреслює талію і виглядає струнко.",
+         details=[], source="DeeDsk2IB1u", date="2026-10-14"),
+    dict(slug="suknya-shokoladna", cat="dresses", fabric="suiting", name="Сукня шоколадна з пишною спідницею", price=None, sizes=[],
+         colors=[("choco", "Шоколад", "#3a261f", ["DgW98VkNMr3_f5"])],
+         lead="Коротка сукня глибокого шоколадного кольору з пишною спідницею і об'ємними рукавами.",
+         details=[], source="DgW98VkNMr3", date="2026-11-30", new=True),
+    # ── Джинси та брюки ──
+    dict(slug="dzhynsy-pryami-temni", cat="jeans", fabric="denim", name="Джинси прямі, темний денім", price=1600, sizes=[],
+         colors=[("indigo", "Темно-сині", "#2f4566", ["Dd8IiGuIDR6_f1", "Dd8IiGuIDR6_f2"])],
+         lead="Прямі джинси класичного темного діму — модель за найнижчою ціною.",
+         details=[], source="Dd8IiGuIDR6", date="2026-10-01"),
+    dict(slug="dzhynsy-z-pryntom", cat="jeans", fabric="denim", name="Джинси з принтом", price=1900, sizes=["25", "26", "27"],
+         colors=[("blue", "Блакитні", "#7d9cc0", ["Dd8IiGuIDR6_f4", "Dd8IiGuIDR6_f3", "Dd8IiGuIDR6_f5", "DgQQ4AwIWr0_f5"])],
+         lead="Широкі джинси з принтом по всьому діму. Залишились останні розміри.",
+         details=["Залишились розміри 25, 26, 27"], source="Dd8IiGuIDR6", date="2026-10-01"),
+    dict(slug="dzhynsy-bezhevi", cat="jeans", fabric="denim", name="Джинси бежеві широкі", price=None, sizes=[],
+         colors=[("beige", "Бежеві", "#d8ccbb", ["Dd8IiGuIDR6_f7", "Dd8IiGuIDR6_f6", "Dd8IiGuIDR6_f8"])],
+         lead="Бежеві широкі джинси з високою посадкою, у розмірах від 34. На цю модель знизили ціну — встигніть забрати свій розмір.",
+         details=["Розміри від 34", "Знижена ціна"], source="Dd8IiGuIDR6", date="2026-10-01"),
+    dict(slug="bryuky-chorni", cat="jeans", fabric="suiting", name="Чорні брюки, що стрункішають", price=None, sizes=[],
+         colors=[("black", "Чорні", "#111111", ["Ddv77VAofDy_f1", "Ddv77VAofDy_f8", "Ddv77VAofDy_f6", "Ddv77VAofDy_f3"])],
+         lead="Найбажаніша модель брюк, яка приховує зайву вагу і дуже класно сідає. П'ять образів — з футболкою, сорочкою, кардиганом, сіткою чи светром.",
+         details=[], source="Ddv77VAofDy", date="2026-09-26"),
+]
+
+ED = [
+    "DgDTxT8Il0C_f1", "DgCBFGroYrX_f6", "DfEXTfeIH_u_f5",
+    "DfmVbNqIsqP_f6", "DfmVbNqIsqP_f2", "DfmVbNqIsqP_f4", "DfmVbNqIsqP_f8",
+    "DfPA8_bIMyY_f9", "DfPA8_bIMyY_f2", "De4EY3dIsqU_f3",
+    "Ddi13y9o-CJ_f2", "Ddi13y9o-CJ_f9",
+    "DgDTxT8Il0C_f8", "DfbhDKpIYI3_f2", "DetZ22Sg169_0", "DeEtQq0Il9v_f8", "DdWsSnbIWZ9_f5", "DfzlIynodC9_f6",
+]
