@@ -134,7 +134,7 @@ export function ProductView({ product: p, crumbs }: { product: Product; crumbs: 
           </nav>
           <p className="pdp-brand">{p.fabric}</p>
           <h1 className="pdp-name">{p.name}</h1>
-          <Price price={price} className="pdp-price" />
+          <Price price={price} old={hasParts ? null : p.old} className="pdp-price" />
           {hasParts && !piece && <p className="pdp-note">{t("Цена за весь комплект. Каждую вещь можно взять отдельно.", "Бүкіл жиынтықтың бағасы. Әр затты бөлек алуға болады.")}</p>}
 
           <div id="opts">

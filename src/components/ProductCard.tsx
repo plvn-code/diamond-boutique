@@ -26,9 +26,9 @@ export function ProductCard({ card, priority = false, sizes = "(max-width: 760px
         <Image src={img(card.photos[0])} alt={card.name} fill sizes={sizes} priority={priority} className="card-img" />
         {card.photos[1] && <Image src={img(card.photos[1])} alt="" fill sizes={sizes} className="card-img card-img-2" aria-hidden />}
         {peek && <Image key={peek} src={img(peek)} alt="" fill sizes={sizes} className="card-img card-img-peek" aria-hidden />}
-        {card.isNew && (
+        {(card.isNew || card.old) && (
           <span className="card-tags">
-            <span className="tag">New</span>
+            {card.old ? <span className="tag tag-sale">−{Math.round((1 - (card.price ?? 0) / card.old) * 100)}%</span> : <span className="tag">New</span>}
           </span>
         )}
       </Link>
@@ -40,7 +40,7 @@ export function ProductCard({ card, priority = false, sizes = "(max-width: 760px
         <Link href={href} className="card-name">
           {card.name}
         </Link>
-        <Price price={card.price} from={card.from} className="card-price" />
+        <Price price={card.price} old={card.old} from={card.from} className="card-price" />
         {card.colors.length > 1 && (
           <span className="card-dots" onPointerLeave={() => setPeek(null)} aria-label={`${card.colors.length} ${colorsWord(card.colors.length, lang)}`}>
             {card.colors.slice(0, MAX_DOTS).map((c) => (

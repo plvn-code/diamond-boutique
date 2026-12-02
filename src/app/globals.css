@@ -2841,7 +2841,7 @@ html:has(.hdr:not(.is-hidden)) .cat-bar {
 .menu-logo {
   font-size: 30px;
 }
-.ftr-logo {
+.ftr-logo:not(.logo-text) {
   font-size: clamp(64px, 14vw, 140px) !important;
   letter-spacing: 0 !important;
 }
@@ -3019,4 +3019,19 @@ html:has(.hdr:not(.is-hidden)) .cat-bar {
     text-decoration: none;
     padding: 6px 4px;
   }
+}
+
+/* sale price */
+.price-old {
+  margin-left: 8px;
+  color: var(--muted, #8a8a8a);
+  font-weight: 300;
+  text-decoration: line-through;
+}
+.price-now.is-sale {
+  color: #b3261e;
+}
+.tag-sale {
+  background: #b3261e;
+  color: #fff;
 }

@@ -204,6 +204,7 @@ export interface Card {
   name: string;
   fabric: string;
   price: number | null;
+  old: number | null;
   /** «от» — a set sold by pieces */
   from: boolean;
   pieces: number;
@@ -219,6 +220,7 @@ export function toCard(p: Product): Card {
     name: p.name,
     fabric: p.fabric,
     price: fromPrice(p),
+    old: p.old,
     from: p.price === null && p.parts.length > 0,
     pieces: p.parts.length,
     colors: p.colors.map((c) => ({ name: c.name, hex: c.hex, photo: c.photos[0] ?? null })),

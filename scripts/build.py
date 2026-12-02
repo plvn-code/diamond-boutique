@@ -26,6 +26,8 @@ FOCUS = getattr(catalog, "FOCUS", {})
 PAD = set(getattr(catalog, "PAD", ()))
 RATIO = getattr(catalog, "RATIO", 2 / 3)
 BG = getattr(catalog, "BG", (255, 255, 255))
+# CROP = {id: (x0, y0, x1, y1)} — fractional box cut before the ratio crop (drops captions burnt into a frame)
+CROP = getattr(catalog, "CROP", {})
 
 
 def crop_ratio(im, ratio, fy=0.42):
@@ -74,6 +76,10 @@ def export(pid, out_dir, ratio, max_w, q):
     if half:
         w, h = im.size
         im = im.crop((0, 0, w // 2, h)) if half == "L" else im.crop((w - w // 2, 0, w, h))
+    if pid in CROP:
+        x0, y0, x1, y1 = CROP[pid]
+        w, h = im.size
+        im = im.crop((round(x0 * w), round(y0 * h), round(x1 * w), round(y1 * h)))
     if ratio:
         im = pad_ratio(im, ratio) if pid in PAD else crop_ratio(im, ratio, FOCUS.get(pid, 0.42))
     if im.width > max_w:
