@@ -476,7 +476,7 @@ span.logo.logo-text {
   white-space: nowrap;
 }
 .hdr-logo .logo-text {
-  --wm: 17px;
+  --wm: min(17px, calc(50vw / (var(--n, 8) * 0.95)));
 }
 @media (min-width: 760px) {
   .hdr-logo .logo-text {
@@ -486,12 +486,13 @@ span.logo.logo-text {
 .menu-logo.logo-text {
   --wm: 15px;
 }
+/* one wide-tracked glyph ≈ 0.95em → long names shrink to fit the screen */
 .ftr-logo.logo-text {
-  --wm: clamp(26px, 7vw, 56px);
+  --wm: min(56px, calc(88vw / (var(--n, 8) * 0.95)));
   letter-spacing: 0.28em;
 }
 .about-mast .logo-text {
-  --wm: clamp(30px, 8vw, 76px);
+  --wm: min(76px, calc(84vw / (var(--n, 8) * 0.95)));
   font-weight: 200;
 }
 .nf-logo.logo-text {

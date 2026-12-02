@@ -2,6 +2,7 @@
 
 Run: ~/Desktop/nudes/research/.venv/bin/python -I scripts/build.py
 Texts in catalog.py are either a plain string (one language) or a (primary, kz) pair.
+Ids ending in L/R (e.g. ABC_2L) take the left/right half of a two-photo collage.
 Product photos are cut to catalog.RATIO (default 2:3) — ids in catalog.PAD are padded with white instead of cropped;
 catalog.FOCUS = {id: 0..1} moves the vertical crop. Editorial photos (catalog.ED) keep their native ratio.
 Existing WebPs are kept (raw frames can be deleted after a build). Delete a WebP to re-export it.
@@ -63,11 +64,16 @@ def export(pid, out_dir, ratio, max_w, q):
         if ratio is None:
             sizes_ed[pid] = Image.open(dst).size
         return True
-    src = os.path.join(RAW, f"{pid}.jpg")
+    # «<code>_<i>L» / «…R» = left / right half of a side-by-side collage
+    half = pid[-1] if pid[-1] in "LR" and pid.rsplit("_", 1)[-1][:-1].lstrip("f").isdigit() else ""
+    src = os.path.join(RAW, f"{pid[:-1] if half else pid}.jpg")
     if not os.path.exists(src):
         missing.append(pid)
         return False
     im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+    if half:
+        w, h = im.size
+        im = im.crop((0, 0, w // 2, h)) if half == "L" else im.crop((w - w // 2, 0, w, h))
     if ratio:
         im = pad_ratio(im, ratio) if pid in PAD else crop_ratio(im, ratio, FOCUS.get(pid, 0.42))
     if im.width > max_w:
