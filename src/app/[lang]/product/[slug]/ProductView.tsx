@@ -39,7 +39,9 @@ export function ProductView({ product: p, crumbs }: { product: Product; crumbs: 
   const current = p.colors.find((c) => c.id === color)!;
   const photos = current.photos.length ? current.photos : p.colors.find((c) => c.photos.length)!.photos;
   const wished = ready && wishlist.includes(p.slug);
-  const sizeOptions = [...sizes, HELP_SIZE, ...(site.measure ? [MEASURE_SIZE] : [])];
+  const help = (site as { sizeHelp?: boolean }).sizeHelp !== false;
+  const sizeOptions = [...sizes, ...(help ? [HELP_SIZE] : []), ...(site.measure ? [MEASURE_SIZE] : [])];
+  const needSize = sizeOptions.length > 0;
   const sizeWord = pick(site.sizeWord);
   const sizeText = (s: string) => (SIZE_LABEL[s] ? pick(SIZE_LABEL[s]) : s);
 
@@ -79,17 +81,17 @@ export function ProductView({ product: p, crumbs }: { product: Product; crumbs: 
   };
 
   const buy = () => {
-    if (!size) {
+    if (needSize && !size) {
       setWarn(true);
       document.getElementById("opts")?.scrollIntoView({ behavior: "smooth", block: "center" });
       return;
     }
     if (hasParts && !piece) {
       p.parts.forEach((x, i) =>
-        add({ slug: p.slug, part: x.id, price: x.price, size: x.sizes.includes(size) || size === HELP_SIZE || size === MEASURE_SIZE ? size : HELP_SIZE, color, photo: photos[0] }, i === p.parts.length - 1),
+        add({ slug: p.slug, part: x.id, price: x.price, size: size && (x.sizes.includes(size) || size === HELP_SIZE || size === MEASURE_SIZE) ? size : HELP_SIZE, color, photo: photos[0] }, i === p.parts.length - 1),
       );
     } else {
-      add({ slug: p.slug, part: piece?.id ?? "", price: price ?? null, size, color, photo: photos[0] });
+      add({ slug: p.slug, part: piece?.id ?? "", price: price ?? null, size: size ?? "", color, photo: photos[0] });
     }
     setAdded(true);
     window.setTimeout(() => setAdded(false), 2200);
@@ -168,6 +170,7 @@ export function ProductView({ product: p, crumbs }: { product: Product; crumbs: 
               </div>
             </div>
 
+            {needSize && (
             <div className="pdp-opt">
               <p className="pdp-label">
                 {sizeWord} {warn && !size && <span className="warn">— {t(`выберите: ${sizeWord.toLowerCase()}`, "таңдаңыз", `оберіть: ${sizeWord.toLowerCase()}`)}</span>}
@@ -185,8 +188,9 @@ export function ProductView({ product: p, crumbs }: { product: Product; crumbs: 
                 ))}
               </div>
               {size === MEASURE_SIZE && C.pdp.measure && <p className="pdp-note">{pick(C.pdp.measure)}</p>}
-              {!sizes.length && size !== MEASURE_SIZE && <p className="pdp-note">{pick(C.pdp.noSizes)}</p>}
+              {!sizes.length && help && size !== MEASURE_SIZE && <p className="pdp-note">{pick(C.pdp.noSizes)}</p>}
             </div>
+            )}
           </div>
 
           <div className="pdp-buy" ref={buyRef}>

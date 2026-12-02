@@ -15,8 +15,14 @@ def get(j):
     c, i, u = j
     f = os.path.join(R, 'raw', f'{c}_{i}.jpg')
     if os.path.exists(f): return
-    req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'})
-    with urllib.request.urlopen(req, timeout=30) as r: open(f, 'wb').write(r.read())
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=30) as r: open(f, 'wb').write(r.read())
+            return
+        except Exception as e:
+            err = e
+    print('FAILED', c, i, err)
 with cf.ThreadPoolExecutor(12) as ex:
     for j, r in zip(jobs, ex.map(lambda j: (get(j), None)[1] if True else None, jobs)): pass
 print(len(jobs), 'jobs')

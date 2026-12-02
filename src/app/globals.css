@@ -873,7 +873,7 @@ span.logo.logo-text {
 }
 .dept-media {
   position: relative;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: var(--pr, 2 / 3);
   overflow: hidden;
   background: var(--photo);
   margin-bottom: 12px;
@@ -997,7 +997,7 @@ span.logo.logo-text {
     grid-template-columns: 1fr 1fr;
   }
   .edit-shot {
-    aspect-ratio: 2 / 3;
+    aspect-ratio: var(--pr, 2 / 3);
   }
   .edit-copy {
     padding: 48px;
@@ -1022,7 +1022,7 @@ span.logo.logo-text {
 }
 .tile-media {
   position: relative;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: var(--pr, 2 / 3);
   overflow: hidden;
   background: var(--photo);
   margin-bottom: 10px;
@@ -1147,7 +1147,7 @@ span.logo.logo-text {
 .card-media {
   position: relative;
   display: block;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: var(--pr, 2 / 3);
   overflow: hidden;
   background: var(--photo);
 }
@@ -1643,7 +1643,7 @@ html:has(.hdr:not(.is-hidden)) .cat-bar {
 }
 .line-img {
   position: relative;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: var(--pr, 2 / 3);
   overflow: hidden;
   background: var(--photo);
 }
@@ -1757,7 +1757,7 @@ html:has(.hdr:not(.is-hidden)) .cat-bar {
 }
 .pdp-shot {
   position: relative;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: var(--pr, 2 / 3);
   scroll-snap-align: start;
   background: var(--photo);
   cursor: zoom-in;
@@ -2382,7 +2382,7 @@ html:has(.hdr:not(.is-hidden)) .cat-bar {
 }
 .about-tile {
   position: relative;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: var(--pr, 2 / 3);
   overflow: hidden;
   background: var(--photo);
 }
@@ -2522,7 +2522,7 @@ html:has(.hdr:not(.is-hidden)) .cat-bar {
 }
 .co-img {
   position: relative;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: var(--pr, 2 / 3);
   background: var(--photo);
 }
 .co-img img {

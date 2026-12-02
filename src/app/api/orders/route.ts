@@ -62,7 +62,7 @@ export async function POST(req: Request) {
       const color = p.colors.find((c) => c.id === str(l.color, 40)) ?? null;
       const qty = Math.min(9, Math.max(1, Math.floor(Number(l.qty)) || 1));
       const price = part ? part.price : p.price;
-      return { p, part, size, color, qty, price };
+      return { p, part, size, sizes, color, qty, price };
     })
     .filter((x): x is NonNullable<typeof x> => Boolean(x));
 
@@ -86,7 +86,7 @@ export async function POST(req: Request) {
     "",
     ...lines.map(
       (l) =>
-        `• ${l.part ? `${pick(lang, l.part.name)} · ` : ""}${pick(lang, l.p.name)}${l.color ? `, ${pick(lang, l.color.name)}` : ""}, ${pick(lang, site.sizeWord).toLowerCase()}: ${sizeText(l.size)}, ${l.qty} ${T("шт", "дана")} — ${l.price === null ? T("цену уточнить", "бағасын нақтылау") : money(l.price * l.qty)}`,
+        `• ${l.part ? `${pick(lang, l.part.name)} · ` : ""}${pick(lang, l.p.name)}${l.color ? `, ${pick(lang, l.color.name)}` : ""}${l.size || l.sizes.length ? `, ${pick(lang, site.sizeWord).toLowerCase()}: ${sizeText(l.size)}` : ""}, ${l.qty} ${T("шт", "дана")} — ${l.price === null ? T("цену уточнить", "бағасын нақтылау") : money(l.price * l.qty)}`,
     ),
     "",
     `${T("Итого", "Барлығы")}: ${count} ${T("шт", "дана")} · ${money(total)}${unpriced ? T(" + позиции с ценой на уточнение", " + бағасы нақтыланатын заттар") : ""}`,
