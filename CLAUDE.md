@@ -3,7 +3,7 @@
 Client: Instagram @diamond_boutique_official_ (15,3K). Showroom «SHOWROOM ✦ CLOTHES», Запоріжжя, вул. Леоніда
 Жаботинського, 20 · щодня 9:00–18:00, неділя до 16:00, онлайн 24/7 · розміри XS–XXL · відправка по Україні та світу ·
 orders in **Direct** (no phone published). Brief 2026-12-02: white onebyone.ua style, photos from the last ~3 months.
-Site: **Ukrainian only**, ₴, port **3058**, Chrome. Folder `~/Desktop/diamond`. Not on GitHub/Vercel yet.
+Site: **Ukrainian only**, ₴, port **3058**, Chrome. Folder `~/Desktop/diamond`. GitHub **plvn-code/diamond-boutique** (public, `~/.local/bin/gh`). Vercel: vladgogal account, project **diamond-boutique-zp** → https://diamond-boutique-zp.vercel.app (framework nextjs, SSO off, env NEXT_PUBLIC_SITE_URL). Deploy: `vercel --global-config ~/.vercel-crm deploy --prod --yes` (or `~/Desktop/_ig/ship.sh <folder> diamond-boutique diamond-boutique-zp`); if the domain doesn't move, `vercel --global-config ~/.vercel-crm alias set <deployment url> diamond-boutique-zp.vercel.app`. CLI deploys only; noindex until launch. Commit + push + deploy after each finished task.
 
 
 **Talk to the user in Russian.** The client section at the top of this file says who the client is, the languages and
