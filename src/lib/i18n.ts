@@ -1,5 +1,6 @@
 import { site } from "./site";
 import { UA } from "./ua";
+import { C } from "@/content";
 
 /**
  * Languages come from site.langs: the first one is the default (no URL prefix, rewritten to /<lang>/… internally),
@@ -23,6 +24,8 @@ export interface T2 {
 
 /** tr(lang, "по-русски / primary", "қазақша", "українською (optional override)") */
 export function tr(lang: Lang, ru: string, kz?: string, ua?: string): string {
+  const w = C.words?.[ru];
+  if (w) return lang === "kz" ? (w.kz ?? w.ru) : w.ru;
   if (lang === "kz") return kz ?? ru;
   if (lang === "ua") return ua ?? UA[ru] ?? ru;
   return ru;

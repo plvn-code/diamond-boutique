@@ -239,8 +239,8 @@ export function CheckoutForm() {
           <div className="sum-row is-total">
             <span>{t("Итого", "Барлығы")}</span>
             <strong>
-              {money(total)}
-              {unpriced && ` + ${t("уточним", "нақтылаймыз")}`}
+              {total > 0 ? money(total) : ""}
+              {unpriced && (total > 0 ? ` + ${t("уточним", "нақтылаймыз")}` : t("уточним", "нақтылаймыз"))}
             </strong>
           </div>
           {error && (

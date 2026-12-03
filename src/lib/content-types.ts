@@ -31,6 +31,8 @@ export interface InfoPage {
 
 /** Everything brand-specific that the template shows. One file per site: src/content.ts */
 export interface Content {
+  /** optional overrides of interface strings, keyed by the Russian text in code (e.g. «Корзина» → «Заявка») */
+  words?: Record<string, T2>;
   meta: { title: T2; description: T2; og: T2 };
   /** short line for the hero aria-label / h1 */
   h1: T2;

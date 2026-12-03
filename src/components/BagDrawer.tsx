@@ -72,13 +72,13 @@ export function BagTotal() {
     <div className="sum">
       <div className="sum-row">
         <span>{things(count, lang)}</span>
-        <span>{money(total)}</span>
+        <span>{total > 0 ? money(total) : ""}</span>
       </div>
       <div className="sum-row is-total">
         <span>{t("Итого", "Барлығы")}</span>
         <strong>
-          {money(total)}
-          {unpriced && ` + ${t("уточним", "нақтылаймыз")}`}
+          {total > 0 ? money(total) : ""}
+          {unpriced && (total > 0 ? ` + ${t("уточним", "нақтылаймыз")}` : t("уточним", "нақтылаймыз"))}
         </strong>
       </div>
       <p className="muted small">{pick(lang, C.bag.note)}</p>
